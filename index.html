@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hello AI Workshop</title>
+  <style>
+    body {
+      font-family: "Segoe UI", Tahoma, sans-serif;
+      background: #f4f6fb;
+      color: #1f2937;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      margin: 0;
+    }
+    .card {
+      background: #fff;
+      padding: 40px 48px;
+      border-radius: 16px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+      text-align: center;
+      max-width: 520px;
+    }
+    h1 { color: #2563eb; margin-top: 0; }
+    #message { font-size: 1.1rem; min-height: 1.6em; }
+    button {
+      margin-top: 16px;
+      padding: 12px 28px;
+      font-size: 1rem;
+      border: none;
+      border-radius: 8px;
+      background: #2563eb;
+      color: #fff;
+      cursor: pointer;
+    }
+    button:hover { background: #1d4ed8; }
+    .note { margin-top: 24px; font-size: 0.85rem; color: #6b7280; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Hello AI Workshop</h1>
+    <p id="message">ยินดีต้อนรับสู่เวิร์กช็อปทดลองใช้ AI สำหรับนักบัญชี (ตัวอย่าง)</p>
+    <button id="btn" type="button">กดเพื่อเริ่มต้น</button>
+    <p class="note">หน้านี้เป็นเว็บทดลอง ใช้ข้อความสมมติทั้งหมด</p>
+  </div>
+  <script>
+    const msg = document.getElementById("message");
+    const btn = document.getElementById("btn");
+    let clicked = false;
+    btn.addEventListener("click", function () {
+      clicked = !clicked;
+      msg.textContent = clicked
+        ? "เยี่ยมมาก! คุณพร้อมเรียนรู้การใช้ AI ช่วยงานบัญชีแล้ว 🎉"
+        : "ยินดีต้อนรับสู่เวิร์กช็อปทดลองใช้ AI สำหรับนักบัญชี (ตัวอย่าง)";
+      btn.textContent = clicked ? "กดอีกครั้งเพื่อย้อนกลับ" : "กดเพื่อเริ่มต้น";
+    });
+  </script>
+</body>
+</html>
